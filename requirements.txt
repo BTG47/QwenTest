@@ -1,0 +1,24 @@
+# qwen-vlm-benchmark
+# Minimal headless requirements for Qwen/VLM inference benchmarking.
+# Target: Linux x86_64 + Python 3.13.x.
+#
+# Notes:
+# - This excludes GNOME/GTK/Libadwaita/Blueprint dependencies.
+# - This excludes Ultralytics/YOLO because the focus is Qwen/VLM inference speed.
+# - If PyTorch/CUDA installation fails on the target machine, install the CUDA-compatible
+#   torch/torchvision pair recommended for that system, then rerun scripts/00_test_environment.py.
+
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.5.4
+qwen-vl-utils==0.0.14
+accelerate==1.13.0
+
+numpy==2.4.4
+opencv-python==4.13.0.92
+pillow==12.2.0
+
+tqdm==4.67.3
+pyyaml==6.0.3
+requests==2.33.1
+av==17.0.1

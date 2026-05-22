@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+conda-meta/
+
+# Hugging Face / model caches
+.cache/
+hf_cache/
+huggingface_cache/
+models_cache/
+
+# Large model files
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+
+# Data and outputs
+#data/images/*
+#!data/images/.gitkeep
+data/annotations/*
+!data/annotations/.gitkeep
+
+outputs/predictions/*
+!outputs/predictions/.gitkeep
+outputs/visualizations/*
+!outputs/visualizations/.gitkeep
+outputs/timings/*
+!outputs/timings/.gitkeep
+outputs/evaluation/*
+!outputs/evaluation/.gitkeep
+
+# Logs
+*.log
+slurm-*.out
